@@ -1,0 +1,10 @@
+[project]
+name = "perturbation-data-modeling"
+version = "0.1.0"
+description = "Predicting drug response (GDSC) from CCLE expression, with interpretation"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "matplotlib"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
